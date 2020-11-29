@@ -9,3 +9,7 @@ and they click
 > "Fetch origin" > "Push Origin"
 
 I suggest to always be refreshing for updates (as above) in between customers.
+
+___
+
+Lastly, to do any of the commands, use VS Code and follow the instructions in `system.cpp`.
