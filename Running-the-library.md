@@ -6,7 +6,7 @@ To run the program, just edit the library's staff credentials in GitHub (staff e
 
 ___
 
-All the instructions on how to do thing in the library are located in the system.cpp file. You **SHOULD NOT** need to go inside _**library.cpp_ or _library.hpp_**. Those are for creating the library only.
+All the instructions on how to do thing in the library are located in the system.cpp file. You **SHOULD NOT** need to go inside **_library.cpp_ or _library.hpp_**. Those are for creating the library only.
 
 ___
 
